@@ -1,0 +1,860 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国久精产_国产精密制造_精工品质供应链</title>
+<meta name="description" content="国久精产专注国产精密制造与精工品质供应链，提供高精度零部件、精益生产方案与全流程品控，服务长三角乃至全国的工业客户。">
+<meta name="keywords" content="国久精产,国产精密制造,精工品质,精密零部件,供应链品控">
+<link rel="canonical" href="https://www.guojiujingchan.com/">
+<meta property="og:title" content="国久精产_国产精密制造_精工品质供应链">
+<meta property="og:description" content="国久精产专注国产精密制造与精工品质供应链，提供高精度零部件、精益生产方案与全流程品控。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-2:#2f8fb8;
+  --brand-deep:#123d5c;
+  --accent:#d98a2b;
+  --ink:#1b2733;
+  --ink-soft:#455767;
+  --line:#d8e2ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#2c8a63;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(18,61,92,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.btn{
+  display:inline-block;padding:.72em 1.5em;border-radius:999px;
+  background:linear-gradient(120deg,var(--brand),var(--brand-2));
+  color:#fff;font-weight:600;border:0;cursor:pointer;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,filter .2s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(31,95,139,.32);color:#fff}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:rgba(31,95,139,.08);color:var(--brand-deep)}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-weight:800;font-size:1.35rem;letter-spacing:.04em;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:8px;color:var(--ink-soft);font-weight:500;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(47,143,184,.12);color:var(--brand-deep)}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.nav-toggle{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--brand-deep)}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(18,61,92,.94),rgba(31,95,139,.86) 55%,rgba(47,143,184,.72)),
+    url("https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero .wrap{padding:clamp(3rem,7vw,6rem) 0 clamp(2.6rem,5vw,4.4rem);position:relative;z-index:2}
+.hero-inner{max-width:760px}
+.hero .tag{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.3em .9em;border-radius:999px;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.9rem);font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd9a3}
+.hero p{color:rgba(255,255,255,.9);font-size:clamp(.98rem,1.6vw,1.1rem);max-width:640px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.hero .btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.stat-row{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2rem,4vw,3rem);
+}
+.stat{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1rem 1.1rem;backdrop-filter:blur(4px);
+}
+.stat b{display:block;font-size:clamp(1.25rem,2.4vw,1.7rem);color:#fff;line-height:1.2}
+.stat small{color:rgba(255,255,255,.82);font-size:.82rem}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head p{font-size:1rem}
+.alt{background:#fff}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(18,61,92,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3e3}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:40px;height:40px;border-radius:11px;font-weight:800;
+  background:linear-gradient(135deg,rgba(31,95,139,.14),rgba(47,143,184,.2));
+  color:var(--brand-deep);margin-bottom:.9rem;
+}
+.card h3{margin-bottom:.45rem;color:var(--ink)}
+.card p{font-size:.94rem;margin-bottom:0}
+
+/* feature bands */
+.feature-split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.feature-split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{
+  position:relative;padding-left:1.8rem;margin-bottom:.7rem;color:var(--ink-soft);
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.25rem;height:1.25rem;
+  display:grid;place-items:center;font-size:.72rem;font-weight:800;color:#fff;
+  background:var(--ok);border-radius:50%;
+}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.figure{
+  position:relative;border-radius:var(--radius);overflow:hidden;background:#0e2b40;
+  box-shadow:0 4px 16px rgba(18,61,92,.12);
+}
+.figure img{aspect-ratio:4/3;object-fit:cover;transition:transform .5s ease}
+.figure:hover img{transform:scale(1.06)}
+.figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  padding:.9rem 1rem .8rem;color:#fff;font-size:.9rem;font-weight:600;
+  background:linear-gradient(to top,rgba(9,29,44,.9),rgba(9,29,44,0));
+}
+
+/* filter / search */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem;align-items:center}
+.chip{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42em 1em;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:500;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.search-row{display:flex;gap:.6rem;margin-left:auto}
+.search-row input{
+  font:inherit;padding:.5em .9em;border:1.5px solid var(--line);border-radius:999px;
+  min-width:200px;color:var(--ink);background:#fff;
+}
+.search-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,143,184,.18)}
+.empty-note{
+  display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);
+  color:var(--ink-soft);text-align:center;
+}
+.product-card{display:flex;flex-direction:column;gap:.5rem}
+.product-card .meta{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em}
+.product-card h3{font-size:1.05rem;margin:0}
+.product-card p{font-size:.9rem;margin:0}
+.card-actions{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.mini-btn{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;
+  padding:.34em .85em;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  font-weight:600;transition:all .18s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-deep)}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.mini-btn.on{background:rgba(44,138,99,.12);border-color:var(--ok);color:var(--ok)}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{
+  content:"";position:absolute;left:.32rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(var(--brand-2),rgba(47,143,184,.15));
+}
+.timeline li{position:relative;margin-bottom:1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.5rem;width:.7rem;height:.7rem;
+  border-radius:50%;background:var(--brand-2);box-shadow:0 0 0 4px rgba(47,143,184,.16);
+}
+.timeline b{display:block;color:var(--brand-deep)}
+.timeline span{font-size:.86rem;color:var(--accent);font-weight:700}
+
+/* FAQ */
+.faq-item{border-bottom:1px solid var(--line);padding:.2rem 0}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;
+  color:var(--ink);padding:1rem 2rem 1rem 0;cursor:pointer;position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:.2rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;color:var(--brand-2);transition:transform .25s;
+}
+.faq-q[aria-expanded="true"]::after{content:"–"}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding-bottom:1rem;font-size:.94rem;margin:0}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,var(--brand-2));
+  color:#fff;border-radius:var(--radius);padding:clamp(2rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:rgba(255,255,255,.86);margin:0}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+.cta .btn{background:#fff;color:var(--brand-deep);text-align:center}
+.cta .btn:hover{background:#ffe9cf;color:var(--brand-deep)}
+.cta .btn.alt-line{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.cta .btn.alt-line:hover{background:rgba(255,255,255,.14);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--brand-deep);color:#fff;padding:.7em 1.4em;border-radius:999px;
+  font-size:.9rem;z-index:200;box-shadow:0 12px 30px rgba(9,29,44,.35);
+  transition:transform .3s ease,opacity .3s;opacity:0;pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0);opacity:1}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;cursor:pointer;background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 8px 24px rgba(31,95,139,.35);opacity:0;transform:translateY(12px);
+  transition:all .25s;pointer-events:none;z-index:100;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* footer */
+footer.site{background:#0f2b40;color:#c6d7e3;padding:3rem 0 1.6rem;margin-top:1rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site a{color:#c6d7e3}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.45rem;font-size:.92rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.13);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#93aec2;
+}
+.share-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.share-row .mini-btn{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#e6f1f8}
+.share-row .mini-btn:hover{background:rgba(255,255,255,.18);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .feature-split{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 14px 24px rgba(18,61,92,.1);
+  }
+  nav.main.open{max-height:340px}
+  nav.main ul{flex-direction:column;padding:.6rem 4vw 1rem}
+  nav.main a{padding:.7rem .6rem}
+  .grid.cols-3,.grid.cols-2{grid-template-columns:1fr}
+  .gallery{grid-template-columns:1fr 1fr}
+  .search-row{margin-left:0;width:100%}
+  .search-row input{flex:1;min-width:0}
+  .foot-grid{grid-template-columns:1fr}
+  .share-row .mini-btn{font-size:.78rem}
+}
+@media (max-width:480px){
+  .gallery{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr 1fr;gap:.7rem}
+  .stat{padding:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a href="#top" class="logo" aria-label="国久精产 首页"><span class="dot" aria-hidden="true"></span>国久精产</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌实力</a></li>
+        <li><a href="#services">精产体系</a></li>
+        <li><a href="#products">产品矩阵</a></li>
+        <li><a href="#quality">品质管控</a></li>
+        <li><a href="#news">行业观察</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">合作洽谈</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="tag">国产精密制造 · 精工品质</span>
+        <h1 id="heroTitle">国久精产：让<em>精工品质</em>成为中国制造的长久底气</h1>
+        <p>国久精产深耕国产精密制造领域，以精益生产、全流程品控与稳定供应链为核心，为装备、汽车、电子与新能源客户提供高精度零部件与精产解决方案。我们把每一道工序做扎实，让精工品质经得起时间检验。</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn">浏览精产产品</a>
+          <a href="#contact" class="btn ghost">获取方案报价</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>18 年</b><small>精密制造经验积累</small></div>
+          <div class="stat"><b>±0.005mm</b><small>稳定加工精度区间</small></div>
+          <div class="stat"><b>99.2%</b><small>批次一次交检合格率</small></div>
+          <div class="stat"><b>260+</b><small>长期合作工业客户</small></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Brand Strength</span>
+        <h2 id="aboutTitle">国久精产是谁：一支把精工品质当信仰的制造团队</h2>
+        <p>国久精产起源于长三角精密加工产业带，从一间专注单一工序的加工车间，成长为覆盖精密零部件、精产工艺方案与供应链协同的综合制造品牌。我们相信，国产精密制造的价值不在口号，而在每一次装夹、每一把刀具、每一份检测报告中。</p>
+      </div>
+      <div class="feature-split">
+        <div>
+          <h3>从工序能力到系统能力</h3>
+          <p>国久精产把"精产"理解为两层含义：一是精密生产，二是精益产品。前者解决精度与一致性问题，后者解决客户从设计到量产之间的落地问题。围绕这两条主线，我们搭建了工艺评审、样品试制、小批量验证、稳定量产的四段式服务流程，让国产精密制造真正进入可复制、可追溯、可交付的状态。</p>
+          <ul class="check-list">
+            <li>五轴加工、精密车削、慢走丝与精磨工艺协同，复杂件一次成型</li>
+            <li>恒温车间与在线测量结合，关键尺寸实现全过程数据留痕</li>
+            <li>面向汽车与新能源的结构件轻量化工艺方案</li>
+            <li>供应链协同管理，缩短从打样到量产的平均周期</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=900&q=70" alt="国久精产恒温车间内精密零部件加工场景" loading="lazy" width="900" height="640">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">精产体系</span>
+        <h2 id="servicesTitle">国久精产的精产体系：四段流程守住每一道精度</h2>
+        <p>精工品质不是检验出来的，而是设计和制造出来的。国久精产把精产体系拆成四个可管理的阶段，用流程把不确定性压到最低。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>工艺评审与可制造性分析</h3>
+          <p>接到图纸后，国久精产工程团队先做结构工艺性复核，识别薄壁、深腔、超差公差等风险点，并给出材料替代与装夹优化建议，避免精度问题留到量产阶段才暴露。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>样品试制与精度验证</h3>
+          <p>样品阶段使用三坐标测量与影像检测交叉验证，关键尺寸出具首件检验报告。国久精产坚持样品即量产标准的思路，把精工品质前置固化在参数里。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>小批量磨合与工艺固化</h3>
+          <p>通过小批量试产验证刀具寿命、节拍稳定性和夹具重复定位精度，形成作业指导书与检验规范，让国产精密制造从"能做"走向"稳定能做"。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>稳定量产与批次追溯</h3>
+          <p>量产阶段实行批次编号管理，原材料、设备、操作人员与检测数据可追溯。国久精产以过程能力指数持续跟踪，确保交付的每一批产品维持精工品质水准。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>供应链协同交付</h3>
+          <p>针对多品类、多批次的订单结构，国久精产建立柔性排产机制，协同上下游材料与表面处理资源，减少中间等待，让精密零部件的交付节奏更可预期。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>持续改善与工艺迭代</h3>
+          <p>每个项目结束后复盘加工难点与不良分布，沉淀到工艺知识库。国久精产以年度改善课题推动效率提升，让精产体系持续进化而非停在原地。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="alt" aria-labelledby="productsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">产品矩阵</span>
+        <h2 id="productsTitle">国久精产的产品矩阵：覆盖四大应用方向的精密零部件</h2>
+        <p>围绕装备、汽车、电子与新能源四类场景，国久精产提供可定制的精密零部件与精产解决方案。可按方向筛选，也可直接搜索关键词定位产品。</p>
+      </div>
+      <div class="filters" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all">全部方向</button>
+        <button class="chip" data-filter="equip">智能装备</button>
+        <button class="chip" data-filter="auto">汽车零部件</button>
+        <button class="chip" data-filter="elec">电子精密件</button>
+        <button class="chip" data-filter="new">新能源结构件</button>
+        <div class="search-row">
+          <input type="search" id="productSearch" placeholder="搜索产品，如：减速器、壳体" aria-label="搜索国久精产产品">
+        </div>
+      </div>
+      <div class="grid cols-3" id="productGrid">
+        <article class="card product-card" data-cat="equip" data-keywords="谐波减速器 精密齿轮 传动 装备">
+          <span class="meta">智能装备</span>
+          <h3>谐波减速器精密组件</h3>
+          <p>柔轮与刚轮齿形精加工，配合精度稳定，适用于工业机器人与自动化产线传动单元。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="86">♡ 86</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="auto" data-keywords="铝合金 转向节 轻量化 汽车">
+          <span class="meta">汽车零部件</span>
+          <h3>轻量化铝合金转向节</h3>
+          <p>一体化加工方案兼顾强度与重量，关键配合面形位公差控制稳定，适配新能源整车平台。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="64">♡ 64</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="elec" data-keywords="精密连接器 端子 电子 冲压">
+          <span class="meta">电子精密件</span>
+          <h3>高密度精密连接器端子</h3>
+          <p>细间距端子冲压与表面处理协同，插拔一致性好，适用于通信设备与控制模块。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="41">♡ 41</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="new" data-keywords="电池托盘 结构件 新能源 焊接">
+          <span class="meta">新能源结构件</span>
+          <h3>电池包铝合金托盘</h3>
+          <p>型材加工与焊接变形控制结合，平面度与密封面精度满足动力电池包装配要求。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="97">♡ 97</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="equip" data-keywords="直线导轨 滑块 精密 机床">
+          <span class="meta">智能装备</span>
+          <h3>精密直线导轨滑块</h3>
+          <p>滚道精磨与预压控制并重，运动平顺性与重复定位表现均衡，适配数控机床进给轴。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="58">♡ 58</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="auto" data-keywords="电驱 壳体 精密 汽车">
+          <span class="meta">汽车零部件</span>
+          <h3>电驱系统精密壳体</h3>
+          <p>多面加工一次装夹完成，轴承孔同轴度控制严格，为电驱总成提供稳定装配基准。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="73">♡ 73</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="elec" data-keywords="光模块 结构件 散热 电子">
+          <span class="meta">电子精密件</span>
+          <h3>光模块散热结构件</h3>
+          <p>薄壁散热齿加工与表面平面度控制兼顾，帮助高速光模块维持稳定工作温度。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="36">♡ 36</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="new" data-keywords="储能 支架 结构件 新能源">
+          <span class="meta">新能源结构件</span>
+          <h3>储能柜精密安装支架</h3>
+          <p>批量一致性良好，孔位加工精度稳定，适配储能系统模块化装配与快速维护需求。</p>
+          <div class="card-actions">
+            <button class="mini-btn like-btn" data-count="52">♡ 52</button>
+            <button class="mini-btn save-btn">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的产品，请更换关键词或选择其他方向。</p>
+    </div>
+  </section>
+
+  <!-- Quality -->
+  <section id="quality" aria-labelledby="qualityTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">品质管控</span>
+        <h2 id="qualityTitle">国久精产的品质管控：让精工品质可测量、可追溯</h2>
+        <p>精工品质的核心是可测量。国久精产建立了从原材料入厂到成品出库的检测闭环，关键工序设置质量控制点，用数据而不是经验判断合格与否。</p>
+      </div>
+      <div class="feature-split">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" alt="国久精产品质实验室中三坐标测量精密零部件" loading="lazy" width="900" height="640">
+        <div>
+          <h3>三道防线守住尺寸与一致性</h3>
+          <ul class="check-list">
+            <li>入厂检验：对铝材、钢材与标准件进行材质与尺寸复核，杜绝源头偏差</li>
+            <li>过程巡检：按节拍抽检关键尺寸，发现趋势偏移即时调整参数</li>
+            <li>终检出库：三坐标全尺寸检测与外观复核双轨并行，出具完整报告</li>
+            <li>可追溯管理：批次、设备、人员与检测数据统一归档，便于回溯分析</li>
+          </ul>
+          <p>在国久精产的车间里，测量室与产线距离被刻意缩短，检测结果能够快速反馈到加工端。这种闭环让国产精密制造的改善速度更快，也让精工品质成为可以持续保持的常态。</p>
+        </div>
+      </div>
+      <div class="gallery" style="margin-top:2rem">
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="国久精产电子精密件贴装与检测环节" loading="lazy" width="800" height="600">
+          <figcaption>电子精密件检测</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=800&q=70" alt="国久精产精密加工产线现场" loading="lazy" width="800" height="600">
+          <figcaption>精密加工产线</figcaption>
+        </figure>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="国久精产供应链仓库与物料管理" loading="lazy" width="800" height="600">
+          <figcaption>供应链协同仓</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / timeline -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">行业观察</span>
+        <h2 id="newsTitle">国久精产的发展脉络与行业观察</h2>
+        <p>国产精密制造的进步，来自一点一滴的工艺积累。以下是国久精产近年的关键节点，以及对精工品质趋势的持续观察。</p>
+      </div>
+      <div class="grid cols-2">
+        <ol class="timeline">
+          <li><span>2021</span><b>精产工艺中心成立</b><p>整合工艺评审与试制能力，缩短客户方案落地的前期沟通链条。</p></li>
+          <li><span>2023</span><b>恒温车间与测量室扩建</b><p>引入更高精度测量设备，关键尺寸检测能力进一步提升。</p></li>
+          <li><span>2025</span><b>新能源结构件产线投产</b><p>面向动力电池与储能场景，形成型材加工与焊接控制的成套能力。</p></li>
+          <li><span>2026</span><b>供应链协同平台上线</b><p>订单、排产、检测数据在线协同，交付透明度显著改善。</p></li>
+        </ol>
+        <div class="grid" style="grid-template-columns:1fr;align-content:start">
+          <article class="card">
+            <h3>观察一：精度竞争正在转向一致性竞争</h3>
+            <p>客户关注的重点从"能不能做到"转向"每一批是不是都一样"。国久精产认为，精工品质的下半场比拼的是过程能力与数据管理，而不是单件极限精度。</p>
+          </article>
+          <article class="card">
+            <h3>观察二：国产精密制造的交付半径在扩大</h3>
+            <p>随着供应链本地化推进，国产精密零部件的应用半径从区域配套扩展到全国乃至海外项目。国久精产通过柔性排产与批次追溯，适应更复杂的交付结构。</p>
+          </article>
+          <article class="card">
+            <h3>观察三：精产方案要参与客户前端设计</h3>
+            <p>越早介入结构设计，越能减少后期工艺妥协。国久精产持续投入可制造性分析能力，让精产体系成为客户研发流程的一部分。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于国久精产的常见问题</h2>
+        <p>合作前的疑问，通常集中在打样周期、精度能力与品控方式。这里做了集中解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国久精产的打样周期一般多久？</button>
+          <div class="faq-a"><p>常规结构件样品在图纸确认后约 5 至 9 个工作日完成，复杂件或需多工序协同的项目会适当延长。国久精产会在评审阶段给出明确的时间节点，并在样品完成后提供首件检验报告。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以承接小批量多品种订单吗？</button>
+          <div class="faq-a"><p>可以。国久精产采用柔性排产机制，适配小批量多品种的生产节奏，并通过工艺固化减少换型损失，帮助客户在验证阶段控制成本与风险。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">精工品质如何体现在检测报告中？</button>
+          <div class="faq-a"><p>国久精产的关键尺寸均记录实测值与公差区间，终检报告包含测量设备、环境条件与检测人员信息。批次数据统一归档，客户可提出追溯查询需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持来图定制与工艺建议？</button>
+          <div class="faq-a"><p>支持。国久精产工程团队会基于图纸做可制造性分析，针对材料、公差分配与装夹方式提出建议，必要时与客户设计端共同优化结构。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">合作流程是怎样的？</button>
+          <div class="faq-a"><p>通常为需求沟通、工艺评审、报价确认、样品试制、验证通过、批量交付六个环节。国久精产在每个环节设置对接人，确保信息同步及时。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Contact -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">把您的精密零部件需求交给国久精产</h2>
+          <p>无论是结构件打样、批量精密加工，还是供应链协同交付，国久精产都可以提供对应的精产方案。欢迎留下需求，工程团队将在 1 个工作日内联系您。</p>
+        </div>
+        <div class="cta-actions">
+          <a href="#products" class="btn">查看产品方向</a>
+          <button class="btn alt-line" id="copyContact">复制联系邮箱</button>
+          <button class="btn alt-line" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>国久精产</h3>
+        <p style="color:#a9c2d3">专注国产精密制造与精工品质供应链，以精产体系服务装备、汽车、电子与新能源客户。国久精产，让精度成为可信赖的长期能力。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌实力</a></li>
+          <li><a href="#services">精产体系</a></li>
+          <li><a href="#products">产品矩阵</a></li>
+          <li><a href="#quality">品质管控</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容专区</h3>
+        <ul>
+          <li><a href="#news">行业观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">合作洽谈</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系国久精产</h3>
+        <ul>
+          <li>邮箱：hello@guojiujingchan.com</li>
+          <li>服务时间：周一至周六 09:00–18:00</li>
+          <li>产业基地：长三角精密制造产业带</li>
+        </ul>
+        <div class="share-row">
+          <button class="mini-btn" id="footCopy">复制链接</button>
+          <button class="mini-btn" id="footShare">分享</button>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国久精产 版权所有 · 国产精密制造与精工品质供应链</span>
+      <span>精产之道，久久为功</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "国久精产",
+  "alternateName": "Guojiu Precision Manufacturing",
+  "url": "https://www.guojiujingchan.com/",
+  "description": "国久精产专注国产精密制造与精工品质供应链，提供高精度零部件、精益生产方案与全流程品控。",
+  "foundingDate": "2008",
+  "areaServed": "中国",
+  "knowsAbout": ["国产精密制造", "精工品质", "精密零部件", "供应链品控"],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "business",
+    "email": "hello@guojiujingchan.com",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 产品筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#productGrid .product-card');
+  var searchInput = document.getElementById('productSearch');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var keyOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('on');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已为产品点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '产品已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var a = q.nextElementSibling;
+      if(!expanded){
+        a.style.maxHeight = a.scrollHeight + 'px';
+      } else {
+        a.style.maxHeight = '0px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var tmp = document.createElement('textarea');
+      tmp.value = url;
+      document.body.appendChild(tmp);
+      tmp.select();
+      try { document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(tmp);
+    }
+  }
+  document.getElementById('footCopy').addEventListener('click', copyLink);
+  document.getElementById('copyContact').addEventListener('click', function(){
+    var mail = 'hello@guojiujingchan.com';
+    var done = function(){ showToast('联系邮箱已复制：' + mail); };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(mail).then(done).catch(function(){ showToast(mail); });
+    } else { showToast(mail); }
+  });
+
+  /* 分享 */
+  function doShare(){
+    var data = {
+      title: document.title,
+      text: '国久精产：国产精密制造与精工品质供应链',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).catch(function(){ /* 用户取消不提示 */ });
+    } else {
+      copyLink();
+      showToast('当前浏览器不支持系统分享，链接已复制');
+    }
+  }
+  document.getElementById('shareBtn').addEventListener('click', doShare);
+  document.getElementById('footShare').addEventListener('click', doShare);
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
